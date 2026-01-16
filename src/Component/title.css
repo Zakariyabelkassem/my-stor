@@ -1,0 +1,17 @@
+.market{
+    width: 100%;
+   height: auto;
+ background-color: black;
+  padding: 1rem 3rem;
+margin-top: 3rem;
+}
+
+.market h2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+} 
+
+.market h2 span{
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(87, 223, 108);
+}

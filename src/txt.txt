@@ -1,0 +1,21 @@
+// 📄 Project upload canvas
+// Paste each page/file of your project below. Follow this format so I can keep everything organized:
+// --- file: src/components/Header.jsx ---
+// (paste the full file contents here)
+// --- end file ---
+
+
+// Guidelines:
+// 1) Send pages one after another. Put the file path/name in the header (helps navigation).
+// 2) If a file is large, it's fine — paste it fully. I'll keep everything in this single canvas so we can iterate.
+// 3) When you've sent all pages, write a single message here (or in chat) that says: **salit** — that tells me you finished.
+// 4) After you say "salit", I'll do a full review (no background waiting) and give:
+// • an assessment of your skill level (beginner/intermediate/advanced) with reasons
+// • biggest strengths and what to improve (prioritized)
+// • concrete fixes for code issues I find and short code examples if needed
+// • advice about using Material UI (MUI): pros/cons and when it's appropriate
+// • optional: a suggested roadmap and small exercises to level up faster
+// 5) If you prefer, you can also paste directly in the chat instead of the canvas — both work.
+
+
+// Ready when you are — paste the first file below using the header format above.

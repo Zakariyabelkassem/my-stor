@@ -1,0 +1,15 @@
+#cards{
+width: 100%;
+height: auto;
+padding: 1rem 2rem;
+margin-top: 2rem;
+display: flex;
+gap: 2rem;
+justify-content: center;
+align-items: center;
+flex-wrap:wrap ;
+ background: linear-gradient(to bottom ,rgba(0,0,0,1)0% , rgba(255, 255, 255, 0.897)30%,  rgba(255, 255, 255, 0.829)50%   , rgb(255, 255, 255) 89%) ;
+
+
+}
+

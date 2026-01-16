@@ -1,0 +1,71 @@
+.Admin{
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Admin .Verification{
+    width: 40%;
+    height:auto;
+    background-color: whitesmoke;
+    border-radius: 0.2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 1rem;
+}
+
+.Admin .Verification h2{ 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid black;
+    cursor: pointer;
+}
+
+
+.Admin .Verification label{
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 600;
+    border-bottom: 1px solid black;
+    cursor: pointer;
+}
+
+.Admin .Verification form{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    width: 70%;
+}
+
+.Admin .Verification form input{
+    width: 90%;
+    padding: 0.5rem ;
+    border: none;
+    outline: none;
+    color: black;
+     background-color: rgb(205, 205, 205);
+     border-radius: 0.2rem;
+}
+
+.Admin .Verification form button{
+       width: 60%;
+    padding: 0.5rem ;
+    border: none;
+    outline: none;
+    color: black;
+     background-color: rgb(218, 218, 218);
+     border-radius: 0.2rem;
+     cursor: pointer;
+     transition: 0.5s ease;
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.Admin .Verification form button:hover{
+    scale: 1.1;
+}
+
